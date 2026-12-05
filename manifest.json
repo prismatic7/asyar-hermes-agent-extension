@@ -1,0 +1,62 @@
+{
+  "id": "com.prismatic7.hermes-agent",
+  "name": "Hermes",
+  "version": "0.1.0",
+  "description": "Hermes Agent status, gateway state, doctor findings, cron jobs and projects.",
+  "author": "Chris Wenn",
+  "icon": "🪽",
+  "type": "extension",
+  "asyarSdk": "^4.20.0",
+  "category": "developer-tools",
+  "background": {
+    "main": "dist/worker.js"
+  },
+  "permissions": ["shell:spawn"],
+  "permissionArgs": {
+    "shell:spawn": ["sh"]
+  },
+  "commands": [
+    {
+      "id": "status",
+      "name": "Hermes · Status",
+      "description": "Model, provider and gateway state",
+      "icon": "📊",
+      "mode": "background"
+    },
+    {
+      "id": "gateway",
+      "name": "Hermes · Gateway Status",
+      "description": "Whether the messaging gateway is running",
+      "icon": "🛰️",
+      "mode": "background"
+    },
+    {
+      "id": "doctor",
+      "name": "Hermes · Doctor",
+      "description": "Health checks and the first problem found",
+      "icon": "🩺",
+      "mode": "background"
+    },
+    {
+      "id": "cron",
+      "name": "Hermes · Cron Jobs",
+      "description": "Count scheduled jobs and name the first",
+      "icon": "⏰",
+      "mode": "background"
+    },
+    {
+      "id": "projects",
+      "name": "Hermes · Projects",
+      "description": "Count projects and name the first two",
+      "icon": "🗂️",
+      "mode": "background"
+    },
+    {
+      "id": "restart",
+      "name": "Hermes · Restart Gateway",
+      "description": "Stop and start the messaging gateway (in-flight turns are interrupted)",
+      "icon": "🔄",
+      "mode": "background"
+    }
+  ]
+}
